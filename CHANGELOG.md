@@ -1,6 +1,14 @@
 # CHANGELOG
 
 
+## v0.1.4 (2026-12-01)
+
+### Bug Fixes
+
+- **deps**: Update dependency numpy to >=1.1,<=2.5.5
+  ([`106957f`](https://github.com/IrrAnd/playground/commit/106957fc3e887ee809f1b7a0ac4a7dc9314c689d))
+
+
 ## v0.1.3 (2026-11-01)
 
 ### Bug Fixes
